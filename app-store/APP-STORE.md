@@ -91,7 +91,8 @@ The 12 levels in Normal mode are free.
 
 ## Screenshots
 
-- iPhone 6.9" display: the six `iphone-*.png` files (2868 × 1320)
+- iPhone 6.1" or 6.3" display: the six `iphone-6.3-*.png` files (2622 × 1206)
+- iPhone 6.9" display (only if App Store Connect asks for it): the six `iphone-6.9-*.png` files (2868 × 1320)
 - iPad 13" display: the six `ipad-*.png` files (2752 × 2064)
 
 Upload them in this order: title, expansion, battle, guardians, final level, level select.
