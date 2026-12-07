@@ -1,0 +1,103 @@
+# Seedlingos: App Store listing
+
+Everything to paste into App Store Connect for version 1.0. Character counts are within Apple's limits.
+
+## App information
+
+| Field | Value |
+| --- | --- |
+| Name (30) | Seedlingos |
+| Subtitle (30) | Calm space strategy game |
+| Primary category | Games → Strategy |
+| Secondary category | Games → Simulation |
+| Copyright | 2026 Goose Games |
+| Support URL | https://seedlingos.rapid-haze-5386.workers.dev/support/ |
+| Marketing URL (optional) | https://seedlingos.rapid-haze-5386.workers.dev/ |
+| Privacy Policy URL | https://seedlingos.rapid-haze-5386.workers.dev/privacy/ |
+| Price | Free |
+
+## Promotional text (170)
+
+```
+Twelve levels are free to play. Grow glowing trees on drifting asteroids, send swarms of seedlings across the dark and claim the whole system.
+```
+
+## Keywords (100)
+
+```
+rts,garden,asteroids,swarm,conquest,relaxing,zen,galaxy,planets,trees,offline,tactics,cosmic,bloom
+```
+
+## Description
+
+```
+Seedlingos is a calm strategy game set among drifting asteroids.
+
+You start with one asteroid and a handful of glowing seedlings. Send them to the empty rocks nearby, plant trees to grow more and spread across the system one asteroid at a time. Rival blooms are doing the same. When your territories meet, it comes down to numbers, timing and where you plant.
+
+GROW
+Seeders grow new seedlings. Wardens grow spores that burst against enemy swarms. Trees toughen with age, and upgrades make them stronger still.
+
+EXPLORE
+You only see what your seedlings have reached. Scout ahead to find the rich asteroids, and watch out for the wild guardians that protect them.
+
+CONQUER
+To take a rival asteroid, clear its defenders and break one of its trees. Then your seedlings dive through the gap to its core. Claim every asteroid to win.
+
+FREE TO PLAY
+• 12 hand-built levels in Normal mode
+• Rivals with their own personalities, who only know what they've explored, just like you
+• A soundtrack generated live as you play
+• Plays offline
+• No ads, no accounts and no tracking
+
+FULL VERSION (one-time purchase)
+• Relaxed: rivals stay home and only defend
+• Handicap: each level deals you one random handicap
+• Custom battles: replay any level against the rivals you choose, once you've beaten all 12
+```
+
+## In-app purchase "Full game" (already set up)
+
+If you want to fill in or check its App Store localization:
+
+- Display name: `Full version`
+- Description (45): `Relaxed, Handicap and Custom battles` (36)
+
+## App Privacy
+
+- Data collection: **Data Not Collected**
+- Tracking: **No**
+
+## Age rating questionnaire
+
+Answer **None** or **No** to everything. The only judgement call is "Cartoon or Fantasy Violence": swarms of glowing dots attacking each other. "None" gives 4+. If you'd rather be cautious, choose "Infrequent/Mild", which gives 9+.
+
+## App Review information
+
+- Sign-in required: **No** (leave the demo account empty)
+- Contact: your name, phone and email
+- Notes:
+
+```
+Seedlingos has no accounts or sign-in.
+
+The in-app purchase "Full game" (com.goosegames.seedlingos.fullgame) is a one-time non-consumable purchase. To find it, tap Start, then tap Relaxed or Handicap. The card that opens shows the price, a buy button and "Restore purchase". The same card can also be opened from Settings → Full version.
+
+Buying unlocks the Relaxed and Handicap modes straight away. Custom battles also need all 12 Normal levels to be beaten, so on a fresh install they stay locked after buying. This is intended.
+
+The 12 levels in Normal mode are free.
+```
+
+## Screenshots
+
+- iPhone 6.9" display: the six `iphone-*.png` files (2868 × 1320)
+- iPad 13" display: the six `ipad-*.png` files (2752 × 2064)
+
+Upload them in this order: title, expansion, battle, guardians, final level, level select.
+
+## Version page
+
+- Add **Full game** under *In-App Purchases and Subscriptions*.
+- Select the build you uploaded.
+- Release: "Manually release this version" lets you pick the launch moment after approval.
