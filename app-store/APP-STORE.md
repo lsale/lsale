@@ -102,3 +102,10 @@ Upload them in this order: title, expansion, battle, guardians, final level, lev
 - Add **Full game** under *In-App Purchases and Subscriptions*.
 - Select the build you uploaded.
 - Release: "Manually release this version" lets you pick the launch moment after approval.
+
+## Header and search result artwork (optional)
+
+Art only, with no interface and no name.
+
+- Header: `art-5244x2950.png` or `art-3840x1646.png`
+- Search result: `art-5244x2950.png`, `art-3840x2560.png` or `art-1920x1280.png`
