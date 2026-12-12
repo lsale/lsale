@@ -91,6 +91,9 @@ The 12 levels in Normal mode are free.
 
 ## Screenshots
 
+For version 1.1, use the captioned set and App Previews in `1.1/` (see `1.1/README.md`). The files below are the plain 1.0 set.
+
+
 - iPhone 6.1" or 6.3" display: the six `iphone-6.3-*.png` files (2622 × 1206)
 - iPhone 6.9" display (only if App Store Connect asks for it): the six `iphone-6.9-*.png` files (2868 × 1320)
 - iPad 13" display: the six `ipad-*.png` files (2752 × 2064)
