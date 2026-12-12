@@ -29,8 +29,15 @@ Upload in this order. The first three appear in search results.
 | iPhone 6.9" display | `preview-iphone-1920x886.mp4` | 1920 × 886 |
 | iPad 13" display | `preview-ipad-1600x1200.mp4` | 1600 × 1200 |
 
-Both are 26.5 s at 30 fps, H.264, with the game's own soundtrack (AAC stereo 256 kbps). The footage is captured from the game, with captions faded in over it: Grow, Swarm, Battle, Nearby (marked "Full version"), then the title.
+Both are 27.5 s at 30 fps, H.264, with the game's own soundtrack (AAC stereo 256 kbps). The footage is captured from the game, with captions faded in over it:
 
-Poster frame: App Store Connect lets you choose it after upload. A frame around 7 s, from the swarm segment, works well.
+1. Grow glowing trees
+2. Upgrade your trees: the real asteroid card opens on a Seeder and buys Growth, then Bark (a ring marks each tap)
+3. Send swarms across the dark
+4. Break through rival blooms
+5. Battle a friend nearby · Local PvP multiplayer (marked "Full version")
+6. Seedlingos · 12 levels free to play
+
+Poster frame: App Store Connect lets you choose it after upload. A frame around 11 s, from the swarm segment, works well.
 
 The App Store shows a preview before the screenshots. With one preview and seven screenshots, the listing has eight items.
