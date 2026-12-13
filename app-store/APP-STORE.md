@@ -54,6 +54,7 @@ FREE TO PLAY
 FULL VERSION (one-time purchase)
 • Relaxed: rivals stay home and only defend
 • Handicap: each level deals you one random handicap
+• Big maps: four huge maps of 30 to 50 asteroids, joined by chokepoints
 • Custom battles: replay any level against the rivals you choose, once you've beaten all 12
 ```
 
@@ -62,7 +63,7 @@ FULL VERSION (one-time purchase)
 If you want to fill in or check its App Store localization:
 
 - Display name: `Full version`
-- Description (45): `Relaxed, Handicap and Custom battles` (36)
+- Description (45): `Relaxed, Handicap, Big maps, Custom battles` (43)
 
 ## App Privacy
 
@@ -82,9 +83,9 @@ Answer **None** or **No** to everything. The only judgement call is "Cartoon or 
 ```
 Seedlingos has no accounts or sign-in.
 
-The in-app purchase "Full game" (com.goosegames.seedlingos.fullgame) is a one-time non-consumable purchase. To find it, tap Start, then tap Relaxed or Handicap. The card that opens shows the price, a buy button and "Restore purchase". The same card can also be opened from Settings → Full version.
+The in-app purchase "Full game" (com.goosegames.seedlingos.fullgame) is a one-time non-consumable purchase. To find it, tap Start, then tap Relaxed, Handicap or Big maps. The card that opens shows the price, a buy button and "Restore purchase". The same card can also be opened from Settings → Full version.
 
-Buying unlocks the Relaxed and Handicap modes straight away. Custom battles also need all 12 Normal levels to be beaten, so on a fresh install they stay locked after buying. This is intended.
+Buying unlocks the Relaxed, Handicap and Big maps modes straight away. Custom battles also need all 12 Normal levels to be beaten, so on a fresh install they stay locked after buying. This is intended.
 
 The 12 levels in Normal mode are free.
 ```
