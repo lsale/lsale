@@ -113,3 +113,4 @@ Art only, with no interface and no name.
 
 - Header: `art-5244x2950.png` or `art-3840x1646.png`
 - Search result: `art-5244x2950.png`, `art-3840x2560.png` or `art-1920x1280.png`
+- Search result video: `search-results-3840x2560.mp4`, a seamless 15-second loop of the same scene coming alive (30 fps, H.264, silent). The App Store plays it muted and on a loop.
