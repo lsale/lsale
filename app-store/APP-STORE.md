@@ -11,9 +11,9 @@ Everything to paste into App Store Connect for version 1.0. Character counts are
 | Primary category | Games → Strategy |
 | Secondary category | Games → Simulation |
 | Copyright | 2026 Goose Games |
-| Support URL | https://seedlingos.rapid-haze-5386.workers.dev/support/ |
-| Marketing URL (optional) | https://seedlingos.rapid-haze-5386.workers.dev/ |
-| Privacy Policy URL | https://seedlingos.rapid-haze-5386.workers.dev/privacy/ |
+| Support URL | https://seedlingos.goosegam.es/support/ |
+| Marketing URL (optional) | https://seedlingos.goosegam.es/ |
+| Privacy Policy URL | https://seedlingos.goosegam.es/privacy/ |
 | Price | Free |
 
 ## Promotional text (170)
