@@ -53,8 +53,8 @@ FREE TO PLAY
 
 FULL VERSION (one-time purchase)
 • Relaxed: rivals stay home and only defend
-• Handicap: each level deals you one random handicap
-• Big maps: four huge maps of 30 to 50 asteroids, joined by chokepoints
+• Handicap: levels 4 to 12, each with one random handicap
+• Big maps: five huge maps of 30 to 50 asteroids, joined by chokepoints
 • Custom battles: replay any level against the rivals you choose, once you've beaten all 12
 ```
 
